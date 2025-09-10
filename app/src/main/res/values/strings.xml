@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Lytacrud</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="nama">Nama</string>
+    <string name="alamat">Alamat</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="laki_laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="tanggal_lahir">Tanggal Lahir</string>
+    <string name="nomor_hp">Nomor HP</string>
+    <string name="nama_orang_tua">Nama Orang Tua</string>
+    <string name="agama">Agama</string>
+    <string name="cita_cita">Cita-cita</string>
+    <string name="hobi">Hobi</string>
+    <string name="simpan">Simpan</string>
+    <string name="update">Update</string>
+    <string name="hapus">Hapus</string>
+    <string name="lihat">Lihat</string>
+    <string name="edit">Edit</string>
+    <string name="create">Tambah Data</string>
+    <string name="data_kosong">Tidak ada data</string>
+    <string name="logout">Logout</string>
+    <string name="welcome">Selamat Datang</string>
+    <string name="data_berhasil_disimpan">Data berhasil disimpan</string>
+    <string name="data_berhasil_diupdate">Data berhasil diupdate</string>
+    <string name="data_berhasil_dihapus">Data berhasil dihapus</string>
+    <string name="konfirmasi_hapus">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+
+    <string-array name="agama_list">
+        <item>Islam</item>
+        <item>Kristen</item>
+        <item>Katholik</item>
+        <item>Konghuchu</item>
+        <item>Hindu</item>
+        <item>Buddha</item>
+    </string-array>
+</resources>
